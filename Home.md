@@ -1,7 +1,8 @@
-## SOSTENIBILIDAD AMBIENTAL # 
+## Ecofriendly# 
+ 
 Integrantes:
-* integrante1 +  (alias usuario github) + Rol
-* integrante1 
+* Emanuel Montoya Fernandez (Emanuel Montoya Fernandez) desarrollador
+* Athina Capelletti (Athina7-7) desarrollador
 # Logo 
  
 

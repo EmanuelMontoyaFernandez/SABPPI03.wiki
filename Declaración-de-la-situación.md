@@ -4,4 +4,3 @@ Las malas costumbres de las personas y la baja conciencia ambiental que desarrol
 La solución a esto es que realicemos un buen uso de las canecas, cambiemos a autos eléctricos, busquemos evitar el derroche de agua, y el resultado que se obtendría seria una baja significativa de dióxido de carbono, merme la producción del petróleo, el pastico sea un material poco conveniente y se use mas el vidrio, etc.
 
 
-### Diagrama de pez

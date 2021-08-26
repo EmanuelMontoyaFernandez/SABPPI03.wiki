@@ -1,4 +1,4 @@
-# presentaremos las que (por ahora) son las funciones que debe cumplir nuestro software para su resultado final# 
+# presentaremos las que (por ahora) son las funciones que debe cumplir nuestro software para su resultado final
 
 ====================
 el software debe poder almacenar contraseñas y correos de los usuarios

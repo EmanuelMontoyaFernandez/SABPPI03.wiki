@@ -1,6 +1,6 @@
 ## ¿Por qué decidimos realizar este proyecto?
 
-Las malas costumbres de las personas y la baja conciencia ambiental que desarrollamos como sociedad consumidora nos ha llevado a un incremento cada año y este aumenta porque cada vez nos vemos obligados a adaptarnos a una nueva industrialización y demás por nuestra poca conciencia frente al reciclaje. 
-La solución a esto es que realicemos un buen uso de las canecas, cambiemos a autos eléctricos, busquemos evitar el derroche de agua, y el resultado que se obtendría seria una baja significativa de dióxido de carbono, merme la producción del petróleo, el pastico sea un material poco conveniente y se use mas el vidrio, etc.
-# Corregir  sugiero "Uso adecuado de los recursos naturales", debido a una sociedad de baja conciencia de los recursos no renovables, y el uso adecuado de los desechos reusables, no usables)
+Quisimos observar el ámbito de las malas costumbres que viven en nosotros, y la falta de conciencia ambiental que estamos desarrollando. 
+La solución a esto es que realicemos concientización en los hábitos matutinos como: un buen uso de las canecas, evitar el derroche de agua, y que el plástico sea un material poco convencional para que puedan resaltar materiales de buen uso como el vidrio, cartón, etc.
+Es una gran problemática actualmente y luchar contra eso seria aportarle un granito a la mejora ambiental.
 

@@ -2,10 +2,11 @@
 ### Tu lugar para aprender a amar el planeta
 
 El proceso del proyecto se fundamentará en el desarrollo de habilidades ecológicas básicas y en la información elemental del medio ambiente y sus extensas ramas.
-El proyecto consta de una aplicación llamada Ecofriendly, que se basará en un juego de cuidado ambiental con ##  mini juegos y recordatorios de por qué debemos cuidar al medio ambiente. Los juegos constaran de actividades pequeñas en su hogar como el ahorro de la energía que se trataría de desconectar aparatos electrónicos una vez ya no sean utilizados mas, también mini actividades como apagar absolutamente todo por una hora y disfrutar del silencio hogareño y sin aparatos electrónicos (los juegos no serian obligatorios, porque la aplicación constaría de una zona exclusivamente de información ambiental, entonces no estarían obligados a tal cosa). Ojo
-**La zona de juegos sería por niveles, y cada vez que completes un nivel de agregan arbolitos (puntos), y así constantemente.**
-**En la parte de información ambiental seria como una enciclopedia ambiental, contendría información de cualquier tipo, y también habría una zona de  
- comentarios donde se recibirían preguntas de temas relacionados a las problemáticas ambientales, y como solucionarlos de poco a poco.**
+El proyecto consta de una aplicación llamada Ecofriendly, que se basará en una forma didáctica para aprender sobre el cuidado ambiental y con recordatorios de cómo y por qué debemos cuidar al medio ambiente. 
+Los recordatorios constaran de actividades pequeñas (será un enunciado que le dirá al usuario recomendaciones para realizar en su vida cotidiana), como por ejemplo, el ahorro de la energía: se trataría de desconectar aparatos electrónicos una vez ya no sean utilizados más, apagar absolutamente todo por una hora y disfrutar del silencio que nos brinda el mundo. Aparte de los recordatorios diarios (que esto lo decide el usuario), también estará la base fundamental de la aplicación que es la "WikiEco", esta sesión se compone de una zona exclusivamente de información ambiental, como la creación del planeta, la fotosíntesis, el compuesto de la mayoría de las cosas que nos rodean del mundo verde, y muchísimos mas temas. 
+
+**La zona de recordatorios sería opcional, y cada vez que completes una actividad propuesta se agregarán arbolitos como si fueran puntos de superación, y así constantemente.**
+**En la parte de "WikiEco" seria como una enciclopedia ambiental, contendría información de cualquier tipo en el ámbito verde.**
 
 
 

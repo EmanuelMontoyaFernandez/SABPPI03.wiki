@@ -9,3 +9,5 @@
 
 * Permitir que se visualice la información de la WikiEco (Enciclopedia).
 
+* Hacer encuestas a los usuarios con sus respectivas opciones. 
+

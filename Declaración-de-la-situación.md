@@ -1,6 +1,8 @@
-## ¿Por qué decidimos realizar este proyecto?
+Observamos las malas costumbres que se viven en la actualidad, y la falta de conciencia ambiental que se desarrolla en la época actual. 
+Realizar concientización es uno de los objetivos, ¿por qué?, porque la mayoría de los recursos se sacan de  ella y la mejor forma para seguir haciéndolo es buscando un método para cuidarla. Aparte debemos tener claro la importancia de cuidar el medio ambiente, en la actualidad estamos sufriendo un grave daño con el cambio climático y todos están buscando la solución a esta gravísimo problema y aquí es donde entra EcoFriendly. EcoFriendly es una de las opciones mas favorables para la comunidad verde que quiere aportar a la mejoría ambiental 
 
-Quisimos observar el ámbito de las malas costumbres que viven en nosotros, y la falta de conciencia ambiental que estamos desarrollando. 
-La solución a esto es que realicemos concientización en los hábitos matutinos como: un buen uso de las canecas, evitar el derroche de agua, y que el plástico sea un material poco convencional para que puedan resaltar materiales de buen uso como el vidrio, cartón, etc.
-Es una gran problemática actualmente y luchar contra eso seria aportarle un granito a la mejora ambiental.
+Fuentes: 
+https://natura.org.co/
+https://noticiasdelaciencia.com/art/36218/la-importancia-de-cuidar-del-medioambiente
+
 
